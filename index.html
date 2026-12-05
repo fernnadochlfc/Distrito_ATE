@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="origin">
+
+    <title>Proyecto WebGIS ATE</title>
+
+    <!-- Leaflet -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.8.0/leaflet.css"
+    >
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="assets/css/map.css">
+
+</head>
+
+<body>
+
+    <div class="contenedor-webgis">
+
+        <!-- PANEL LATERAL -->
+        <aside class="panel-lateral">
+
+            <!-- ENCABEZADO -->
+            <div class="encabezado">
+                <h2>WEBGIS ATE</h2>
+                <p>Sistema de información geográfica</p>
+            </div>
+
+            <!-- BUSCADOR -->
+            <div class="seccion">
+                <h3>Buscar ubicación</h3>
+
+                <input
+                    type="text"
+                    id="buscador"
+                    placeholder="Buscar lugar..."
+                >
+
+                <button id="btnBuscar">Buscar</button>
+            </div>
+
+            <!-- MAPAS BASE -->
+            <div class="seccion">
+                <h3>Mapas base</h3>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="mapaBase"
+                        id="baseOSM"
+                        checked
+                    >
+                    OpenStreetMap
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="mapaBase"
+                        id="baseSatellite"
+                    >
+                    Google Satellite
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="mapaBase"
+                        id="baseOrtofoto"
+                    >
+                    Ortofoto IGN
+                </label>
+            </div>
+
+            <!-- CAPAS TEMATICAS -->
+            <div class="seccion">
+                <h3>Capas temáticas</h3>
+
+                <label>
+                    <input type="checkbox" id="chkColegios">
+                    Colegios
+                </label>
+
+                <label>
+                    <input type="checkbox" id="chkComisarias">
+                    Comisarías
+                </label>
+
+                <label>
+                    <input type="checkbox" id="chkHospitales">
+                    Hospitales
+                </label>
+
+                <label>
+                    <input type="checkbox" id="chkIndustrias">
+                    Industrias
+                </label>
+
+                <label>
+                    <input type="checkbox" id="chkMercados">
+                    Mercados
+                </label>
+
+                <label>
+                    <input type="checkbox" id="chkBuses">
+                    Paraderos de buses
+                </label>
+            </div>
+
+            <!-- INFORMACION -->
+            <div class="seccion">
+                <h3>Información</h3>
+
+                <p class="texto-info">
+                    Selecciona una capa para visualizar
+                    sus elementos geográficos.
+                </p>
+            </div>
+
+            <!-- PIE DEL PANEL -->
+            <div class="pie-panel">
+                Proyecto WebGIS - Ate
+            </div>
+
+        </aside>
+
+        <!-- CONTENEDOR DEL MAPA -->
+        <main class="contenedor-mapa">
+            <div id="map"></div>
+        </main>
+
+    </div>
+
+    <!-- Leaflet -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.8.0/leaflet.js"></script>
+
+    <!-- JavaScript del mapa -->
+    <script src="assets/js/map.js"></script>
+
+</body>
+</html>
